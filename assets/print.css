@@ -1,0 +1,43 @@
+.print-page { background: #fff; padding: 1rem 1.5rem; }
+.print-toolbar { margin-bottom: 1rem; }
+
+.report-head { text-align: center; border-bottom: 2px solid #000; padding-bottom: .5rem; margin-bottom: 1rem; }
+.report-head h1 { font-size: 1.35rem; margin: 0; text-transform: uppercase; }
+.report-head h2 { font-size: 1.05rem; margin: .2rem 0 0; font-weight: 600; }
+.report-head .meta { font-size: .9rem; margin-top: .25rem; }
+
+.report-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.report-table th, .report-table td { border: 1px solid #000; padding: .3rem .5rem; }
+.report-table th { background: #eee; }
+.sign-col { width: 22%; }
+
+.hall-page { page-break-after: always; }
+.hall-page:last-child { page-break-after: auto; }
+
+/* admit slips: two per row */
+.slip-sheet { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.slip { border: 1.5px solid #000; padding: .6rem .8rem; page-break-inside: avoid; font-size: .85rem; }
+.slip .slip-title { text-align: center; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid #000; padding-bottom: .25rem; margin-bottom: .4rem; }
+.slip dl { margin: 0; display: grid; grid-template-columns: 7.5rem 1fr; row-gap: .1rem; }
+.slip dt { font-weight: 600; }
+.slip dd { margin: 0; }
+.slip .seat-big { font-size: 1.3rem; font-weight: 700; }
+.slip .slip-sign { margin-top: 1.4rem; display: flex; justify-content: space-between; font-size: .75rem; }
+
+@media print {
+  .no-print { display: none !important; }
+  .print-page { padding: 0; }
+  @page { size: A4; margin: 12mm; }
+  .seat { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 12px 10px;
+    background: var(--paper);
+    z-index: 1000;
+    box-sizing: border-box;
+}
