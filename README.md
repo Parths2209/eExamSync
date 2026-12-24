@@ -29,18 +29,6 @@ A web-based system to manage exam seating arrangements, built as a college group
 6. Open the project in your browser via `http://localhost/e-ExamSync/`.
 7. Log in with the default administrator account created by `database.sql` (username `admin`, password `admin123`) and **change the password immediately** via Change Password.
 
-## Screenshots
-
-![Login](assets/screenshots/login_page.png)
-![Dashboard](assets/screenshots/dashboard_page.png)
-![Seating chart](assets/screenshots/seating_chart_page.png)
-
-More screenshots are in `assets/screenshots/`, and system diagrams (DFD, use case, activity, sequence, deployment, ER) are in `assets/diagrams/`.
-
-## Documentation
-
-Project documentation and presentation are in the [`docs/`](docs/) folder.
-
 ## Author
 
 **Parth Sutar** — [GitHub](https://github.com/Parths2209) · Kolhapur, Maharashtra
